@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>i18n/en.json</file>
+        <file>i18n/da.json</file>
+        <file>SKILL.md</file>
+    </qresource>
+</RCC>

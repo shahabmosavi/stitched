@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Stitched
+Name[da]=Stitched
+Comment=Create timelapses and split videos
+Comment[da]=Lav timelapses og opdel videoer
+Exec=stitched open
+Icon=stitched
+Terminal=false
+Categories=AudioVideo;Video;
+StartupWMClass=stitched
